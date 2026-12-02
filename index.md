@@ -31,6 +31,6 @@ RESPECD brings the RE research community and practitioners together to work on t
 - Michael Unterkalmsteiner (Blekinge Institute of Technology)
 - Björn Regnell (Lund University)
 
----
+## Contact
 
-Contact: open an issue in the [respecd-ws](https://github.com/respecd-ws) GitHub organization.
+Open an issue in the [respecd-ws](https://github.com/respecd-ws) GitHub organization.
